@@ -1,0 +1,27 @@
+{
+  "name": "nnptud-c6",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "start": "nodemon ./bin/www",
+    "import:users": "node ./bin/import-users.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "~1.4.4",
+    "debug": "~2.6.9",
+    "dotenv": "^17.3.1",
+    "exceljs": "^4.4.0",
+    "express": "~4.16.1",
+    "express-validator": "^7.3.1",
+    "http-errors": "~1.6.3",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.1.6",
+    "morgan": "~1.9.1",
+    "multer": "^2.1.1",
+    "nodemailer": "^8.0.2",
+    "nodemon": "^3.1.11",
+    "pug": "2.0.0-beta11",
+    "slugify": "^1.6.6"
+  }
+}
